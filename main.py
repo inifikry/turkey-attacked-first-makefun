@@ -13,6 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 SS = 2  # supersample, then downscale for smooth edges
 W = H = 1024
 
+# Palet hangat Natal: merah dinding, hijau garland, cokelat anjing.
 INK = (74, 44, 28)
 WALL_TOP = (96, 38, 44)
 WALL_BOT = (140, 62, 58)
@@ -95,6 +96,7 @@ def paw_print(cx, cy, r, color, angle=0):
 
 
 def background(rng):
+    """Dinding, lantai, jendela bersalju, garland, dan pohon di kanan."""
     # wall gradient
     for y in range(0, 706, 4):
         t = y / 706
@@ -228,6 +230,7 @@ def ruined_table(rng):
 
 
 def dog():
+    """Anjing bersalah: kaki merah terangkat, bib kotor, senyum polos."""
     # tail thumping guiltily behind
     poly([(884, 820), (990, 742), (1002, 800), (916, 884)], DOG_D, INK, 5)
     ell(958, 726, 1006, 786, DOG_L, INK, 4)
