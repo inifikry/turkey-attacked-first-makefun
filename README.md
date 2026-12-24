@@ -7,8 +7,8 @@
 A programmatic cartoon for the make.fun "Caught Red-Pawed: The Guilty Dog
 Christmas Picture Contest".
 
-`main.py` draws the whole scene with PIL only (no external assets, no
-network): a golden dog sitting beside the ruined Christmas dinner table,
+`main.py` draws the whole scene with the Python standard library only
+(no external assets, no network): a golden dog sitting beside the ruined Christmas dinner table,
 one front paw raised to the camera and smeared red with cranberry sauce,
 gravy moustache, a stained napkin bib, a fork hidden behind his back, a
 drumstick bone tucked under his askew Santa hat, red paw prints marching
